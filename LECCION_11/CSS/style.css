@@ -214,8 +214,6 @@ main .about .imgs .imgBox .img1{
 } 
 
 
-
-
 main .about .content{
     display: flex;
     flex-direction: column;
@@ -228,3 +226,4 @@ main .about .content .text2{
     flex-direction: column;
     justify-content: left;
 }
+/* 3284328957825 */
