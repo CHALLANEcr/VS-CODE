@@ -1,24 +1,32 @@
+// menu hamburguesa
 let navbar = document.querySelector('nav');
-document.querySelector('.hamburger').onclick = () =>{
-    navbar.classList.toggle('active');
-}
-//Formulartio de inscripcion
-let formulario = document.getElementById('mi_formulario');
-let correo = document.getElementById('correo');
-let aviso = document.getElementById('aviso_enviado');
-//evita que la pagina se vaya a recargar
+let hamburguesa = document.querySelector('.hamburger');
+
+hamburguesa.onclick = () => {
+    let abierto = navbar.classList.toggle('active');
+    hamburguesa.setAttribute('aria-expanded', abierto);
+};
+// cierra el menú al tocar una opción si no en el celular queda tapando la pagina
+navbar.querySelectorAll('a').forEach((enlace) => {
+    enlace.onclick = () => {
+        navbar.classList.remove('active');
+        hamburguesa.setAttribute('aria-expanded', 'false');
+    };
+});
+// formulario de inscripcion
+let formulario = document.querySelector('.formulario_inscripcion');
+let correo = formulario.querySelector('input[name="correo"]');
+
 formulario.onsubmit = (evento) => {
-    evento.prevenDefault();
-    //revisa si en la parte del correo en el formulario tiene el @ y el punto
+    // evita que la pagina se recargue o salte al header
+    evento.preventDefault();
+
+    // revisa que el correo tenga @ y punto
     if (!correo.value.includes('@') || !correo.value.includes('.')) {
-        alert('Por favor ingresar un correo valido');
+        alert('Por favor ingresar un correo válido');
         return;
     }
-}
-let formulario = document.querySelector('.formulario_inscripcion');
-let boton = document.querySelector('.cta-naranja-form');
-boton.onclick = (evento) => {
-    evento.prevenDefault();
-    alert('!Formulario enviado correctamente');
+
+    alert('¡Formulario enviado correctamente!');
     formulario.reset();
-}
+};

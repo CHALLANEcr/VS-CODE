@@ -13,8 +13,10 @@ body{
 }
 #inicio{
     display: flex;
-    width: 100%;
+    width: 100vw;
     min-height: 100vh;
+    /* la medida svh es la altura mas pequena visible y ayuda a respetar el navbar */
+    min-height: 100svh;
     flex-direction: column;
     justify-content: center;
 }
@@ -27,6 +29,7 @@ body{
     flex-wrap: wrap;
     gap: 15px;
     background: #f4f6f562;
+    position: relative;
 }
 .logo{
     display: flex;
@@ -89,7 +92,6 @@ body{
         width: 75px;
         height: 75px;
     }
-
     #inicio #navegacion a i{
         font-size: 38px;
     }
@@ -497,7 +499,8 @@ main #etapas{
     position: relative;
     overflow: hidden;
     display: flex;
-    width: 430px;
+    width: 100%;
+    max-width: 430px;
     height: fit-content;
     flex-direction: column;
     justify-content: center;
