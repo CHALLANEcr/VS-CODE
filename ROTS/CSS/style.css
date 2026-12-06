@@ -947,6 +947,7 @@ main #formulario form{
     justify-content: center;
 }
 main #formulario form .form1{
+    width: 100%;
     display: flex;
     align-items: center;
     align-content: center;
@@ -955,6 +956,7 @@ main #formulario form .form1{
     flex-wrap: wrap;
 }
 main #formulario form div input{
+    width: 100%;
     display: flex;
     padding: 22px;
     align-items: center;
@@ -1019,7 +1021,6 @@ main .texto{
     font-size: 20px;
     font-style: normal;
     font-weight: 700;
-    
 }
 footer{
     width: 100%;
@@ -1218,6 +1219,6 @@ footer .mini-nav a{
         width: 100%;
     }
     main #formulario form div input{
-        width: max-content;
+        min-width: 200px;
     }
 }
