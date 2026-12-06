@@ -1193,3 +1193,28 @@ footer .mini-nav a{
         background-position: 60% center;
     }
 }
+@media (max-width: 400px){
+    main #la-leyenda{
+        padding: 20px;
+        justify-content: center;
+    }
+    main #etapas{
+        padding: 10px 0;
+    }
+    #cards_etapas{
+        padding: 0 0;
+    }
+    .card_etapas{
+        width: 300px;
+    }
+    main #formulario{
+        padding: 10px;
+        justify-content: center;
+    }
+    main #formulario form div{
+        width: 100%;
+    }
+    main #formulario form div input{
+        width: max-content;
+    }
+}

@@ -9,13 +9,16 @@ let aviso = document.getElementById('aviso_enviado');
 //evita que la pagina se vaya a recargar
 formulario.onsubmit = (evento) => {
     evento.prevenDefault();
-    //evalua sin en la parte del correo en el formulario tiene el @ y el punto
+    //revisa si en la parte del correo en el formulario tiene el @ y el punto
     if (!correo.value.includes('@') || !correo.value.includes('.')) {
         alert('Por favor ingresar un correo valido');
         return;
     }
-    //activa la venta de confirmacion del correo
-    window.style.display = 'block';
-    //reseteo del formulario
+}
+let formulario = document.querySelector('.formulario_inscripcion');
+let boton = document.querySelector('.cta-naranja-form');
+boton.onclick = (evento) => {
+    evento.prevenDefault();
+    alert('!Formulario enviado correctamente');
     formulario.reset();
 }
