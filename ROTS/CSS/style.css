@@ -53,6 +53,7 @@ body{
     border-radius: 30px;
     background: rgba(0, 0, 0, 0.30);
     z-index: 1000;
+    position: sticky;
 }
 /* estilo de las opciones del menu */
 .op_menu{
