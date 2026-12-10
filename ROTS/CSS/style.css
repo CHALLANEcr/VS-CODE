@@ -1191,8 +1191,11 @@ footer .mini-nav a{
     }
 }
 @media (max-width: 500px){
+    main #etapas{
+        padding: 10px 0;
+    }
     .card_etapas{
-        width: 370px;
+        width: 360px;
     }
     #inicio #headercontent{
         background-position: 60% center;
